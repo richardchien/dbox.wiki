@@ -1,3 +1,0 @@
-- [Home]()
- - [Get Started]()
-- [Second]()
